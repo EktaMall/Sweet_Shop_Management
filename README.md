@@ -264,18 +264,6 @@ The AI served as a powerful pair-programming partner, allowing me to focus on th
 
 See [TEST_REPORT.md](./TEST_REPORT.md) for detailed test results and coverage information.
 
-## Screenshots
-
-### Login Page
-![Login Page](./screenshots/login.png)
-
-### Dashboard
-![Dashboard](./screenshots/dashboard.png)
-
-### Admin Features
-![Admin Features](./screenshots/admin.png)
-
-*(Note: Screenshots should be added after running the application)*
 
 ## License
 
